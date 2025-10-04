@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixmos v4 — Full</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Fixmos v4</h1>
+  <div class="controls">
+    <input id="searchBar" placeholder="Search tutorials, chips, GPUs..." />
+    <select id="categorySel"></select>
+    <button id="searchBtn" class="btn">Search</button>
+    <button id="adminBtn" class="btn">Admin</button>
+  </div>
+</header>
+<main class="container">
+  <section id="publicArea" class="card"></section>
+
+  <section id="detailArea" class="card hidden"></section>
+
+  <section id="adminArea" class="card hidden">
+    <h2>Admin — Create Tutorial</h2>
+    <div class="grid">
+      <label>Category</label><select id="admCategory"><option>Smartphone</option><option>GPU</option><option>CPU</option><option>Chip-level</option></select>
+      <label>Device/Target</label><input id="admDevice" placeholder="e.g. Laptop GPU" />
+      <label>Title</label><input id="admTitle" placeholder="Guide title" />
+      <label>Difficulty</label><select id="admDifficulty"><option>Easy</option><option>Medium</option><option>Advanced</option><option>Expert</option></select>
+      <label>Intro</label><input id="admIntro" />
+      <label>Tools (comma)</label><input id="admTools" />
+      <label>Safety notes (comma)</label><input id="admSafety" />
+      <label>Steps (one per line)</label><textarea id="admSteps" rows="6"></textarea>
+      <label>Upload Images</label><input id="admFiles" type="file" accept="image/*" multiple />
+      <div id="admPreview" class="thumbRow"></div>
+      <label>Image URLs (one per line)</label><textarea id="admImageUrls" rows="3"></textarea>
+      <label>Video embed (YouTube)</label><input id="admVideo" placeholder="https://www.youtube.com/embed/..." />
+      <label>Interactive SVG (optional)</label><textarea id="admSVG" rows="5" placeholder="Paste SVG markup with data-tip attributes"></textarea>
+      <div style="margin-top:8px">
+        <button id="admSave" class="btn">Save to Local Library</button>
+        <button id="admExport" class="btn">Export Library</button>
+      </div>
+    </div>
+
+    <hr/>
+    <h3>Certification / Quiz</h3>
+    <label>Associate quiz to tutorial key</label><input id="quizKey" placeholder="tutorial key (title)"/>
+    <label>Questions (JSON array: [{q:'',options:['a','b'],answer:0}])</label><textarea id="quizJson" rows="6"></textarea>
+    <div><button id="saveQuiz" class="btn">Save Quiz</button></div>
+    <div style="margin-top:12px"><button id="adminLogout" class="btn" style="background:#ef4444">Exit Admin</button></div>
+  </section>
+
+  <section id="certArea" class="card hidden">
+    <h2>Certification</h2>
+    <div id="quizArea"></div>
+  </section>
+</main>
+<footer class="meta">© Fixmos v4 — Safety first. Expert content gated.</footer>
+<script src="js/idb.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/cert.js"></script>
+</body>
+</html>

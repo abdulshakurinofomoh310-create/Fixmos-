@@ -1,0 +1,59 @@
+[
+  {
+    "title": "GPU (Laptop) \u2014 Reflow for Dead GPU (Educational)",
+    "device": "Laptop GPU (BGA)",
+    "issue": "No display / artifacts",
+    "category": "GPU",
+    "difficulty": "Expert",
+    "intro": "Educational reflow guide. Professional equipment required.",
+    "tools": [
+      "Hot air station",
+      "Flux",
+      "Thermocouple"
+    ],
+    "safety": [
+      "Fume extraction",
+      "ESD mat",
+      "Training required"
+    ],
+    "steps": [
+      "Remove heatsink and thermal paste",
+      "Preheat board",
+      "Apply reflow profile",
+      "Inspect under microscope"
+    ],
+    "images": [
+      "https://via.placeholder.com/800x450.png?text=GPU+reflow"
+    ],
+    "video": "https://www.youtube.com/embed/6fG3yQ5oN0Y",
+    "simulation": {
+      "svg": "<svg width='500' height='220' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='20' width='460' height='180' rx='8' fill='#eef6ff' stroke='#0b5cff'/><g transform='translate(60,60)'><rect width='140' height='80' fill='#ffe' stroke='#c90' data-tip='GPU Package: BGA array'/><text x='10' y='18' font-size='12'>GPU Package</text></g><circle cx='350' cy='110' r='24' fill='#fff' stroke='#999' data-tip='Heatsink mounting point'/></svg>"
+    }
+  },
+  {
+    "title": "CPU Socket Pin Bend \u2014 Gentle Straighten",
+    "device": "Desktop CPU (PGA)",
+    "issue": "Bent pins",
+    "category": "CPU",
+    "difficulty": "Advanced",
+    "intro": "How to inspect and gently straighten pins (educational).",
+    "tools": [
+      "Magnifier",
+      "Fine probe",
+      "Flat surface"
+    ],
+    "safety": [
+      "Work static-free",
+      "Do not force pins"
+    ],
+    "steps": [
+      "Compare pins to donor CPU",
+      "Use probe to nudge pins gently",
+      "Test fit into socket carefully"
+    ],
+    "images": [
+      "https://via.placeholder.com/800x450.png?text=CPU+pins"
+    ],
+    "video": ""
+  }
+]
